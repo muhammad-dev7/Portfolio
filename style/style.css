@@ -15,6 +15,7 @@ ul {
 
 html {
   font-size: 62.5%;
+  scroll-behavior: smooth;
 }
 
 body {
@@ -23,6 +24,12 @@ body {
   color: #c5c7c9;
   font-weight: 400;
   background-color: #121212;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
 }
 
 .heading-secondary {
@@ -139,14 +146,13 @@ body {
   }
 }
 
-/* .header__btn . */
-
 /************************/
 /***** Hero Section *****/
 /************************/
 
 .section-hero {
   border-bottom: 1px solid #1d2227;
+  overflow: hidden;
 }
 
 .hero {
@@ -156,6 +162,10 @@ body {
   padding: 9.6rem 0;
   max-width: 120rem;
   align-items: flex-start;
+}
+
+.hero__text-box {
+  flex: 1;
 }
 
 .hero .status {
@@ -365,9 +375,11 @@ body {
 .hero__img {
   position: relative;
   & img {
-    max-width: 48rem;
+    max-width: 48rem; 
     max-height: 48rem;
     border-radius: 12px;
+    width: 100%;
+    height: auto;
   }
 }
 
@@ -664,6 +676,7 @@ body {
 .projects__card--tags {
   margin-top: 1.8rem;
   display: flex;
+  flex-wrap: wrap;
   & .tag {
     font-size: 1.2rem;
     padding: 0.6rem;
