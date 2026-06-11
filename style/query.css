@@ -1,0 +1,284 @@
+
+/* 1280px */
+
+@media (max-width: 80em) {
+  html {
+    font-size: 56.25%;
+  }
+
+  .header-container,
+  .hero,
+  .about-me,
+  .projects,
+  .skills,
+  .footer {
+    width: min(100% - 4.8rem, 110rem);
+  } 
+
+  .contact {
+    width: min(100% - 4.8rem, 110rem);
+  }
+
+  .hero {
+    gap: 5.6rem;
+  }
+
+  .hero__title {
+    font-size: 6rem;
+  }
+
+}
+
+/* 992px */
+
+@media (max-width: 62em) {
+  .nav__list {
+    gap: 2.4rem;
+  }
+
+  .hero {
+    align-items: center;
+    padding: 7.2rem 0;
+    gap: 4.8rem;
+  }
+  
+  .hero__title {
+    font-size: 5.4rem;
+  }
+  
+  .hero__text {
+    font-size: 1.8rem;
+  }
+  
+  .hero__img-box {
+    flex-basis: 40rem;
+  }
+  
+  .about-me {
+    grid-template-columns: 1fr;
+    gap: 5.6rem;
+    padding: 7.2rem 0;
+  }
+  
+  .projects {
+    padding: 7.2rem 0;
+  }
+
+  .projects__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .skills {
+    padding: 7.2rem 0;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    padding: 3.2rem;
+  }
+}
+
+/* 768px */
+
+/* TODO mobile nav */
+@media (max-width: 48em) {
+  html {
+    font-size: 50%;
+  }
+
+  .header-container,
+  .hero,
+  .about-me,
+  .projects,
+  .skills,
+  .footer {
+    width: min(100% - 3.2rem, 100%);
+  }
+
+  .contact {
+    width: min(100% - 3.2rem, 100%);
+  }
+
+
+  .header__link {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav__btns {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 6.4rem 0;
+  }
+
+  .hero__text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__title {
+    font-size: 5.2rem;
+    letter-spacing: -1px;
+  }
+
+  .hero__techs--list {
+    gap: 2rem;
+  }
+
+  .hero__img-box {
+    width: min(100%, 40rem);
+  }
+
+  .about-me {
+    padding: 6.4rem 0;
+  }
+
+  .about-me__text-box {
+    text-align: center;
+  }
+
+  .projects {
+    padding: 6.4rem 0;
+  }
+
+  .projects__header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .project__card--img-box {
+    height: 24rem;
+  }
+
+  .skills {
+    padding: 6.4rem 0;
+  }
+
+  .skills__text-box {
+    text-align: center;
+  }
+
+  .tools-group__tools {
+    gap: 1.6rem;
+  }
+
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.6rem;
+    text-align: center;
+  }
+}
+
+/* 640px */
+@media (max-width: 40em) {
+  .heading-secondary {
+    font-size: 3rem;
+  }
+
+  .heading-span {
+    font-size: 1.2rem;
+  }
+
+  .header-container,
+  .hero,
+  .about-me,
+  .projects,
+  .skills,
+  .footer {
+    width: min(100% - 2.4rem, 100%);
+  }
+
+  .contact {
+    width: min(100% - 2.4rem, 100%);
+  }
+
+  .hero {
+    padding: 4.8rem 0;
+  }
+
+  .hero .status {
+    font-size: 1.2rem;
+  }
+
+  .hero__span {
+    font-size: 1.8rem;
+  }
+
+  .hero__title {
+    font-size: 4.4rem;
+  }
+
+  .hero__text {
+    font-size: 1.6rem;
+  }
+
+  .hero__techs--title {
+    font-size: 1.6rem;
+  }
+
+  .hero__tech {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+
+  .about-me,
+  .projects,
+  .skills {
+    padding: 4.8rem 0;
+  }
+
+  .about-me__feature {
+    padding: 1.6rem;
+  }
+
+  .projects__cards {
+    grid-template-columns: 1fr;
+    justify-self: center;
+    max-width: 50rem;
+  }
+
+  .projects__card--title-box {
+    align-items: flex-start;
+  }
+
+  .tools-group__tools {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-self: center;
+  }
+
+  .contact__address--item {
+    gap: 1.2rem;
+  }
+}
+
+/* 400px */
+@media (max-width: 25em) {
+  .hero__title {
+    font-size: 3.8rem;
+  }
+
+  .hero__techs--list {
+    gap: 1.4rem;
+  }
+
+  .about-me__features {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-group__tools {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer {
+    padding-inline: 0;
+  }
+}
