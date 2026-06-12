@@ -17,36 +17,71 @@
         <a class="header__link" href="#">Muhammad</a>
         <nav aria-label="Primary navigation">
           <ul class="nav__list">
-            <li><a class="nav__link" href="#section-hero">Home</a></li>
-            <li><a class="nav__link nav__link--active" href="#section-about-me">About</a></li>
-            <li><a class="nav__link" href="#section-projects">Projects</a></li>
-            <li><a class="nav__link" href="#section-skills">Skills</a></li>
-            <li><a class="nav__link" href="#section-contact">Contact</a></li>
+            <li class="nav__link-item">
+              <svg class="mobile-nav__icons">
+                <use href="assets/icons/icons.svg#home"></use>
+              </svg>
+              <a class="nav__link" href="#section-hero">Home</a>
+            </li>
+            <li class="nav__link-item nav__link-item--active">
+              <svg class="mobile-nav__icons">
+                <use href="assets/icons/icons.svg#person"></use>
+              </svg>
+              <a class="nav__link" href="#section-about-me">About</a>
+            </li>
+            <li class="nav__link-item">
+              <svg class="mobile-nav__icons">
+                <use href="assets/icons/icons.svg#folder"></use>
+              </svg>
+              <a class="nav__link" href="#section-projects">Projects</a>
+            </li>
+            <li class="nav__link-item">
+              <svg class="mobile-nav__icons">
+                <use href="assets/icons/icons.svg#code"></use>
+              </svg>
+              <a class="nav__link" href="#section-skills">Skills</a>
+            </li>
+            <li class="nav__link-item">
+              <svg class="mobile-nav__icons">
+                <use href="assets/icons/icons.svg#mail"></use>
+              </svg>
+              <a class="nav__link" href="#section-contact">Contact</a>
+            </li>
           </ul>
         </nav>
         <div class="nav__btns">
-          <a
-            href="https://www.github.com"
-            aria-label="GitHub profile"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="nav__btn"
-          >
-            <svg aria-hidden="true" focusable="false">
-              <use href="assets/icons/icons.svg#github"></use>
+          <div class="nav__btns--social">
+            <a
+              href="https://www.github.com"
+              aria-label="GitHub profile"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav__btn"
+            >
+              <svg aria-hidden="true" focusable="false">
+                <use href="assets/icons/icons.svg#github"></use>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com"
+              aria-label="Linkedin profile"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav__btn"
+            >
+              <svg aria-hidden="true" focusable="false">
+                <use href="assets/icons/icons.svg#linkedin"></use>
+              </svg>
+            </a>
+          </div>
+          <button class="header__mobile-nav-btn">
+            <svg class="nav-bar">
+              <use href="assets/icons/icons.svg#nav-bar"></use>
             </svg>
-          </a>
-          <a
-            href="https://www.linkedin.com"
-            aria-label="Linkedin profile"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="nav__btn"
-          >
-            <svg aria-hidden="true" focusable="false">
-              <use href="assets/icons/icons.svg#linkedin"></use>
+            <svg class="nav-close hidden">
+              <use href="assets/icons/icons.svg#nav-close"></use>
             </svg>
-          </a>
+          </button>
         </div>
       </div>
     </header>
@@ -59,10 +94,11 @@
             <span class="hero__span">Hi, I'm</span>
             <h1 class="hero__title">Muhammad<br />Abdelaziz</h1>
             <p class="hero__text">
-              Frontend Developer specializing in translating complex designs into fast, accessible, production-ready interfaces.
+              Frontend Developer specializing in translating complex designs
+              into fast, accessible, production-ready interfaces.
             </p>
             <div class="hero__btns">
-              <a class="hero__main-btn" href="#"
+              <a class="hero__main-btn" href="#section-projects"
                 >View Work
                 <svg
                   aria-hidden="true"
@@ -302,7 +338,9 @@
                   </div>
                 </div>
                 <p class="projects__card--text">
-                  Implementng a complex marketing homepage with a fully responsive interface while maintaining visual fidelity across screen sizes.
+                  Implementng a complex marketing homepage with a fully
+                  responsive interface while maintaining visual fidelity across
+                  screen sizes.
                 </p>
                 <ul class="projects__card--tags">
                   <li class="tag">Visual Accuracy</li>
@@ -358,7 +396,9 @@
                   </div>
                 </div>
                 <p class="projects__card--text">
-                  High-fidelity implementation of the Vue.js homepage with responsive layouts, reusable sections, and close visual accuracy to the original design.
+                  High-fidelity implementation of the Vue.js homepage with
+                  responsive layouts, reusable sections, and close visual
+                  accuracy to the original design.
                 </p>
                 <ul class="projects__card--tags">
                   <li class="tag">UI Recreation</li>
@@ -367,7 +407,6 @@
                 </ul>
               </div>
             </article>
-            
           </div>
         </div>
       </section>
@@ -384,58 +423,58 @@
               Tools and technologies behind the interfaces I build.
             </p>
           </div>
-              <ul class="tools-group__tools">
-                <li class="tools-group__tool">
-                  <div class="tools-group__tool--icon-container">
-                    <svg aria-hidden="true" focusable="false">
-                      <use href="assets/icons/icons.svg#html"></use>
-                    </svg>
-                  </div>
-                  <div class="tools-group__tool--text-box">
-                    <span class="tools-group__tool--title">HTML</span>
-                  </div>
-                </li>
-                <li class="tools-group__tool">
-                  <div class="tools-group__tool--icon-container">
-                    <svg aria-hidden="true" focusable="false">
-                      <use href="assets/icons/icons.svg#css"></use>
-                    </svg>
-                  </div>
-                  <div class="tools-group__tool--text-box">
-                    <span class="tools-group__tool--title">CSS</span>
-                  </div>
-                </li>
-                <li class="tools-group__tool">
-                  <div class="tools-group__tool--icon-container">
-                    <svg aria-hidden="true" focusable="false">
-                      <use href="assets/icons/icons.svg#js"></use>
-                    </svg>
-                  </div>
-                  <div class="tools-group__tool--text-box">
-                    <span class="tools-group__tool--title">JavaScript</span>
-                  </div>
-                </li>
-                <li class="tools-group__tool">
-                  <div class="tools-group__tool--icon-container">
-                    <svg aria-hidden="true" focusable="false">
-                      <use href="assets/icons/icons.svg#figma"></use>
-                    </svg>
-                  </div>
-                  <div class="tools-group__tool--text-box">
-                    <span class="tools-group__tool--title">Figma</span>
-                  </div>
-                </li>
-                <li class="tools-group__tool">
-                  <div class="tools-group__tool--icon-container">
-                    <svg aria-hidden="true" focusable="false">
-                      <use href="assets/icons/icons.svg#git"></use>
-                    </svg>
-                  </div>
-                  <div class="tools-group__tool--text-box">
-                    <span class="tools-group__tool--title">Git</span>
-                  </div>
-                </li>
-              </ul>
+          <ul class="tools-group__tools">
+            <li class="tools-group__tool">
+              <div class="tools-group__tool--icon-container">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="assets/icons/icons.svg#html"></use>
+                </svg>
+              </div>
+              <div class="tools-group__tool--text-box">
+                <span class="tools-group__tool--title">HTML</span>
+              </div>
+            </li>
+            <li class="tools-group__tool">
+              <div class="tools-group__tool--icon-container">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="assets/icons/icons.svg#css"></use>
+                </svg>
+              </div>
+              <div class="tools-group__tool--text-box">
+                <span class="tools-group__tool--title">CSS</span>
+              </div>
+            </li>
+            <li class="tools-group__tool">
+              <div class="tools-group__tool--icon-container">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="assets/icons/icons.svg#js"></use>
+                </svg>
+              </div>
+              <div class="tools-group__tool--text-box">
+                <span class="tools-group__tool--title">JavaScript</span>
+              </div>
+            </li>
+            <li class="tools-group__tool">
+              <div class="tools-group__tool--icon-container">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="assets/icons/icons.svg#figma"></use>
+                </svg>
+              </div>
+              <div class="tools-group__tool--text-box">
+                <span class="tools-group__tool--title">Figma</span>
+              </div>
+            </li>
+            <li class="tools-group__tool">
+              <div class="tools-group__tool--icon-container">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="assets/icons/icons.svg#git"></use>
+                </svg>
+              </div>
+              <div class="tools-group__tool--text-box">
+                <span class="tools-group__tool--title">Git</span>
+              </div>
+            </li>
+          </ul>
         </div>
       </section>
       <!-- Contact Section -->
@@ -465,7 +504,9 @@
                   </div>
                   <div class="address__item--text-box">
                     <span class="address__item--type">Email</span>
-                    <a class="email" href="mailto:muhammad.abdelaziz75@gmail.com"
+                    <a
+                      class="email"
+                      href="mailto:muhammad.abdelaziz75@gmail.com"
                       >muhammad.abdelaziz75@gmail.com</a
                     >
                   </div>
@@ -545,7 +586,12 @@
         <p class="footer__text">© 2025 Muhammad. All rights reserved.</p>
         <ul class="footer__socials">
           <li>
-            <a href="https://github.com/muhammad-dev7" area-label="GitHub profile" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://github.com/muhammad-dev7"
+              area-label="GitHub profile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <svg
                 aria-hidden="true"
                 focusable="false"
@@ -556,7 +602,12 @@
             </a>
           </li>
           <li>
-            <a href="https://www.linkedin.com/in/muhammad-dev7/" area-label="Linkedin profile" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://www.linkedin.com/in/muhammad-dev7/"
+              area-label="Linkedin profile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <svg
                 aria-hidden="true"
                 focusable="false"
